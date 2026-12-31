@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>Making Biscuits</title>
+<meta name="description" content="A bakery run by cats. They knead the dough, ducks buy the bread.">
+<meta property="og:title" content="Making Biscuits">
+<meta property="og:description" content="A bakery run by cats. They knead the dough, ducks buy the bread.">
+<meta property="og:image" content="https://zeffirojoe.github.io/browser-games/covers/making-biscuits.jpg">
+<meta name="theme-color" content="#ffe7bd">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2032%2032'%3E%3Cellipse%20cx%3D'16'%20cy%3D'18'%20rx%3D'14'%20ry%3D'10'%20fill%3D'%23d98f45'%2F%3E%3Cpath%20d%3D'M8%2013l3%207M15%2011l2%208M22%2012l1%207'%20stroke%3D'%23ffe7bd'%20stroke-width%3D'2.4'%20stroke-linecap%3D'round'%2F%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="style-a53579cf63.css">
+</head>
+<body data-mode="">
+<canvas id="view" tabindex="0" aria-label="Making Biscuits"></canvas>
+
+<div id="pads" hidden><div id="stick" hidden><i></i></div><div id="buttons"></div></div>
+<p id="grab">Click to carry on</p>
+
+<main id="start">
+  <div class="card">
+    <h1>Making Biscuits</h1>
+    <p class="say">A bakery run by cats. Wake them, stroke them, knead along with them, and sell the bread to ducks.</p>
+    <button id="begin" data-go="Start baking" disabled><span>Loading 0%</span></button>
+    <p class="keys mouse">Everything is done with the mouse
+Hold the button to knead or stroke, drag a kitty to move it, Esc to pause</p>
+    <p class="keys thumbs">Touch and hold to knead or stroke
+Drag a kitty to move it, pinch to look closer</p>
+    <p class="keep">Your progress is saved in this browser.</p>
+  </div>
+</main>
+
+<section id="turn"><p>Turn your phone sideways to play</p></section>
+<section class="over" id="other" hidden><div><h2>Playing in another tab</h2><p>This tab has stopped so it can’t write over your progress.</p><button>Play here instead</button></div></section>
+<section class="over" id="full" hidden><div><h2>Progress isn’t being saved</h2><p>This browser won’t let the game store anything, perhaps because it’s a private window. You can still play.</p><button>Carry on</button></div></section>
+<section class="over" id="lost" hidden><div><h2>The picture was lost</h2><p>The graphics card dropped the game. Your progress is saved.</p><button>Open it again</button></div></section>
+<script>window.GAME = {"slug":"making-biscuits","engine":"engine-e74acecb5e","pack":"game-81271a6bcb.pck","shaders":"shaders-69b27148e8.json","sizes":{"engine-e74acecb5e.wasm":32012415,"game-81271a6bcb.pck":524460},"touch":{"PLAY":{"buttons":[["cancel","Pause"]]}}};</script>
+<script type="module" src="page-e6b551584d.js"></script>
+</body>
+</html>
